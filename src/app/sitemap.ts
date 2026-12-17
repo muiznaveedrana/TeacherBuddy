@@ -39,7 +39,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${baseUrl}/privacy`,
-      lastModified: new Date('2024-11-12'), // Last policy update
+      lastModified: new Date('2026-12-17'), // Last policy update (AdSense disclosure)
       changeFrequency: 'monthly',
       priority: 0.5, // Legal pages - medium priority
     },
@@ -48,6 +48,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: new Date('2024-11-12'), // Last terms update
       changeFrequency: 'monthly',
       priority: 0.5, // Legal pages - medium priority
+    },
+    {
+      url: `${baseUrl}/about`,
+      lastModified: new Date('2026-12-17'),
+      changeFrequency: 'yearly',
+      priority: 0.5,
+    },
+    {
+      url: `${baseUrl}/contact`,
+      lastModified: new Date('2026-12-17'),
+      changeFrequency: 'yearly',
+      priority: 0.5,
     },
   ]
   // Note: /create is excluded (requires auth, not for public indexing)

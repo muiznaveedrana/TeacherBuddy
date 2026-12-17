@@ -21,7 +21,7 @@ export default function PrivacyPolicy() {
       {/* Content */}
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <h1 className="text-4xl font-bold text-gray-900 mb-4">Privacy Policy</h1>
-        <p className="text-gray-600 mb-8">Last Updated: November 12, 2024</p>
+        <p className="text-gray-600 mb-8">Last Updated: December 17, 2026</p>
 
         <div className="bg-white rounded-lg shadow-sm p-8 space-y-8">
           {/* Introduction */}
@@ -66,6 +66,26 @@ export default function PrivacyPolicy() {
               We use cookies and similar technologies to improve your experience, analyze usage patterns, and maintain
               your session. You can control cookie settings through your browser preferences.
             </p>
+
+            <h3 className="text-xl font-semibold text-gray-800 mb-3 mt-4">2.4 Advertising (Google AdSense)</h3>
+            <p className="text-gray-700 leading-relaxed mb-3">
+              FreeMathPrintable.com is free because it is supported by advertising. We use Google AdSense to show ads.
+            </p>
+            <ul className="list-disc pl-6 text-gray-700 space-y-2">
+              <li>Third-party vendors, including Google, use cookies to serve ads based on a user&apos;s prior visits to this website or other websites.</li>
+              <li>Google&apos;s use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the Internet.</li>
+              <li>
+                You may opt out of personalised advertising by visiting{" "}
+                <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" className="text-blue-700 hover:text-blue-800 underline">Google Ads Settings</a>.
+                You can also opt out of some third-party vendors&apos; use of cookies for personalised advertising at{" "}
+                <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer" className="text-blue-700 hover:text-blue-800 underline">www.aboutads.info</a>.
+              </li>
+              <li>
+                Visitors in the UK, EEA and Switzerland are asked for consent before personalised ads are shown, via a
+                Google-certified consent message. To learn more, see{" "}
+                <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="text-blue-700 hover:text-blue-800 underline">How Google uses information from sites or apps that use its services</a>.
+              </li>
+            </ul>
           </section>
 
           {/* How We Use Your Information */}
@@ -92,7 +112,7 @@ export default function PrivacyPolicy() {
               We do not sell your personal information. We may share your information only in the following circumstances:
             </p>
             <ul className="list-disc pl-6 text-gray-700 space-y-2">
-              <li><strong>Service Providers:</strong> With trusted third-party services that help us operate (hosting, payment processing, analytics)</li>
+              <li><strong>Service Providers:</strong> With trusted third-party services that help us operate (hosting, payment processing, analytics, and advertising partners such as Google AdSense)</li>
               <li><strong>Legal Requirements:</strong> When required by law or to protect our rights and safety</li>
               <li><strong>Business Transfers:</strong> In connection with a merger, acquisition, or sale of assets</li>
               <li><strong>With Your Consent:</strong> When you explicitly agree to share information</li>
@@ -227,7 +247,8 @@ export default function PrivacyPolicy() {
           <div className="mt-4 space-x-4">
             <Link href="/" className="text-gray-300 hover:text-white">Home</Link>
             <Link href="/terms" className="text-gray-300 hover:text-white">Terms of Service</Link>
-            <a href="mailto:support@freemathprintable.com" className="text-gray-300 hover:text-white">Contact</a>
+            <Link href="/about" className="text-gray-300 hover:text-white">About</Link>
+            <Link href="/contact" className="text-gray-300 hover:text-white">Contact</Link>
           </div>
         </div>
       </footer>

@@ -284,7 +284,8 @@ export default function TermsOfService() {
           <div className="mt-4 space-x-4">
             <Link href="/" className="text-gray-300 hover:text-white">Home</Link>
             <Link href="/privacy" className="text-gray-300 hover:text-white">Privacy Policy</Link>
-            <a href="mailto:support@freemathprintable.com" className="text-gray-300 hover:text-white">Contact</a>
+            <Link href="/about" className="text-gray-300 hover:text-white">About</Link>
+            <Link href="/contact" className="text-gray-300 hover:text-white">Contact</Link>
           </div>
         </div>
       </footer>

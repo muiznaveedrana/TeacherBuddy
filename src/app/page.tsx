@@ -438,7 +438,8 @@ export default function LandingPage() {
             <div>
               <h3 className="text-lg font-semibold mb-4">Support</h3>
               <ul className="space-y-2">
-                <li><a href="mailto:support@freemathprintable.com" className="text-gray-300 hover:text-white">Contact Us</a></li>
+                <li><Link href="/about" className="text-gray-300 hover:text-white">About Us</Link></li>
+                <li><Link href="/contact" className="text-gray-300 hover:text-white">Contact Us</Link></li>
                 <li><Link href="/#how-it-works" className="text-gray-300 hover:text-white">How it Works</Link></li>
               </ul>
             </div>

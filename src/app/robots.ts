@@ -27,6 +27,9 @@ export default function robots(): MetadataRoute.Robots {
           '/free-printables/*', // Year/topic/subtopic pages
           '/privacy',           // Privacy Policy
           '/terms',             // Terms of Service
+          '/about',             // About Us
+          '/contact',           // Contact
+          '/ads.txt',           // AdSense authorised sellers
         ],
         disallow: [
           '/api/*',              // All API routes

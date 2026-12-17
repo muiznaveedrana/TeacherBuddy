@@ -5,6 +5,10 @@ import { CookieConsentBanner } from "@/components/CookieConsentBanner";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { NavigationProgressProvider } from "@/components/NavigationProgress";
 
+// Publisher ID must match public/ads.txt. Env override only if it is a real ca-pub ID.
+const envAdsenseId = process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID;
+const ADSENSE_CLIENT_ID = envAdsenseId?.startsWith('ca-pub-') ? envAdsenseId : 'ca-pub-2634937463075074';
+
 // Mulish (formerly Muli) for clean, modern body text
 const mulish = Mulish({
   subsets: ["latin"],
@@ -85,6 +89,15 @@ export default function RootLayout({
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="msapplication-TileImage" content="/icons/icon-144x144.png" />
         <meta name="msapplication-TileColor" content="#1d4ed8" />
+        {/* Google AdSense: account verification + Auto ads loader.
+            Must load for every visitor (incl. Google's crawler) so the site can be reviewed.
+            EU/UK consent is handled by Google's certified CMP (AdSense > Privacy & messaging). */}
+        <meta name="google-adsense-account" content={ADSENSE_CLIENT_ID} />
+        <script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT_ID}`}
+          crossOrigin="anonymous"
+        />
         <GoogleAnalytics />
         <script
           dangerouslySetInnerHTML={{
