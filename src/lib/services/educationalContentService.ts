@@ -40,7 +40,7 @@ export async function generateEducationalContent(
 ): Promise<EducationalContent> {
   try {
     const model = genAI.getGenerativeModel({
-      model: 'gemini-2.0-flash-exp',
+      model: process.env.GEMINI_MODEL || 'gemini-3.5-flash',
       generationConfig: {
         temperature: 0.3, // Low temperature for consistent, factual content
         maxOutputTokens: 2000,

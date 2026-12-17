@@ -183,7 +183,7 @@ let _model: ReturnType<typeof genAI.getGenerativeModel> | null = null
 function getModel() {
   if (!_model) {
     _model = genAI.getGenerativeModel({
-      model: 'gemini-2.5-flash',
+      model: process.env.GEMINI_MODEL || 'gemini-3.5-flash',
   // Temporarily disable function calling to test basic HTML generation
   // tools: [{
   //   functionDeclarations: [{
@@ -1297,7 +1297,7 @@ async function getBaseTemplateCache(): Promise<string | null> {
     // Create Gemini cache (one-time)
     console.log('📦 Creating base template cache...')
     const cache = await genAI.cacheManager.create({
-      model: 'gemini-2.5-flash',
+      model: process.env.GEMINI_MODEL || 'gemini-3.5-flash',
       contents: [{
         role: 'user',
         parts: [{ text: baseTemplate }]

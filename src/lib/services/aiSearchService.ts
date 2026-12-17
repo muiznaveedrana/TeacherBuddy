@@ -167,7 +167,7 @@ export async function parseSearchQuery(query: string): Promise<ParsedSearchQuery
   try {
     // Use Gemini Flash (cheapest, fastest)
     const model = genAI.getGenerativeModel({
-      model: 'gemini-2.0-flash-exp',
+      model: process.env.GEMINI_MODEL || 'gemini-3.5-flash',
       generationConfig: {
         temperature: 0.1, // Low temperature for consistent parsing
         maxOutputTokens: 200,
